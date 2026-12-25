@@ -48,6 +48,7 @@ Base is a secure, low-cost, developer-friendly Ethereum L2 built by Coinbase. It
 | **Contango** | Decentralized perpetuals on Base | [Website](https://contango.xyz) |
 | **Sonne Finance** | Native lending and borrowing on Base | [Website](https://sonne.finance) |
 | **Reserve Protocol** | Create backed stablecoins on Base | [Website](https://reserve.org) |
+| **Bitpont Swap** | Browse Base token pairs and open swaps for ETH, WETH or cbBTC against USDC | [Website](https://www.bitpont.com/swap/base/) |
 | **Uniswap V4** | Latest Uniswap version with custom hooks on Base | [Website](https://uniswap.org) |
 | **Ether.fi** | Decentralized ETH staking and restaking | [Website](https://ether.fi) |
 | **Fluid Protocol** | Liquidity layer for lending and DEX on Base | [Website](https://fluid.instadapp.io) |
